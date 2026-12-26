@@ -96,23 +96,22 @@ def point_cloud(cx, cy):
 
 
 def header():
-    first, _ = pixel_word("DANG HO", 56, 70, 12, 0)
-    second, _ = pixel_word("HAI", 56, 172, 12, .9)
-    body = first + second + corners(34, 48, 560, 232, OK)
-    body += rect(34, 20, 172, 28, OK, r=4) + text(44, 40, "engineer: CV", 19, "#04130a", weight=700)
-    body += text(56, 325, "Computer Vision · Machine Vision · Edge AI", 25, FG, weight=700)
-    body += text(56, 362, "Fresher, Computer Science 2026 · Can Tho, Vietnam", 21, DIM)
+    name, _ = pixel_word("DANG HO HAI", 56, 104, 12, 0)
+    body = name + corners(34, 80, 728, 132, OK)
+    body += rect(34, 46, 172, 28, OK, r=4) + text(44, 66, "engineer: CV", 19, "#04130a", weight=700)
+    body += text(56, 264, "Computer Vision · Machine Vision · Edge AI", 25, FG, weight=700)
+    body += text(56, 301, "Computer Science · Vietnam", 21, DIM)
     body += point_cloud(1010, 170)
     body += (f'<style>@keyframes sweep{{from{{transform:translateX(0)}}to{{transform:translateX(420px)}}}}</style>'
              f'<g class="sweep">{rect(800, 50, 3, 260, CYAN, r=1)}{rect(786, 50, 31, 260, CYAN, r=1, extra="opacity=\".12\"")}</g>')
     body += text(1010, 350, "3D scan → shape defect found", 20, DIM, "middle")
-    card("header", 1280, 392, body, "Dang Ho Hai. Computer Vision, Machine Vision and Edge AI. Fresher in Can Tho, Vietnam.")
+    card("header", 1280, 392, body, "Dang Ho Hai. Computer Vision, Machine Vision and Edge AI. Computer Science, Vietnam.")
 
 
 def stack():
-    groups = [("LANGUAGES", OK, ["C++17", "Python", "TypeScript"]),
-              ("VISION · 3D", CYAN, ["OpenCV", "Open3D", "YOLOv8", "InsightFace"]),
-              ("MODEL · EDGE", WARN, ["PyTorch", "ONNX", "TensorRT", "QLoRA"]),
+    groups = [("LANGUAGES", OK, ["C++", "Python"]),
+              ("VISION · 3D", CYAN, ["OpenCV", "Open3D", "YOLO", "InsightFace"]),
+              ("MODEL · EDGE", WARN, ["PyTorch", "ONNX", "TensorRT"]),
               ("SERVE · BUILD", NG, ["FastAPI", "Qdrant", "PostgreSQL", "Docker", "CMake", "Linux"])]
     body = ""
     for i, (title, color, tools) in enumerate(groups):
@@ -151,7 +150,7 @@ if __name__ == "__main__":
     OUT.mkdir(exist_ok=True)
     header()
     project("visionqc", "VisionQC 3D", "Personal · private repo",
-            ["3D-scan defect inspector in C++17:", "ICP alignment, small U-Net on colour."],
+            ["3D-scan defect inspector in C++:", "ICP alignment, small U-Net on colour."],
             "101/104 · 86/87", "defects not passed as OK (MVTec 3D-AD)", OK)
     project("facemask", "Face Mask Detection", "Personal",
             ["YOLOv8m, 3 classes, exported to", "TensorRT FP16 on an RTX 3050 laptop."],
@@ -162,15 +161,6 @@ if __name__ == "__main__":
     project("parking", "Parking Spot Occupancy", "Personal",
             ["Finds spots with OpenCV connected", "components, classifies them with an SVM."],
             "empty / taken", "rechecks only the spots that changed", NG)
-    project("rag", "Internal RAG Q&A Platform", "Internship at VinSmart Future · team project",
-            ["I built the frontend of the employee chat app and the admin console: Nuxt/Vue, TypeScript, Tailwind."],
-            "REST + SSE", "token streaming, citations, agent status, conversation history", CYAN, w=1280)
-    project("lifemate", "LifeMate voice agent", "Zalo AI Challenge 2026 · team of 2",
-            ["Vietnamese voice-to-action agent.", "Tool calling with a fine-tuned Qwen."],
-            "QLoRA 4-bit", "checked step by step on a dev split", WARN)
-    project("nexusedu", "NexusEdu", "Team project · student support",
-            ["I worked on the web UI (Next.js):", "advisor dashboards and alert center."],
-            "real-time", "alerts pushed over WebSocket", OK)
     stack()
     button("linkedin", "LinkedIn", CYAN)
     button("email", "Email", NG)
