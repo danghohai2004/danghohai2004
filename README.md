@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.svg" alt="Dang Ho Hai. Computer Vision, Machine Vision and Edge AI. Computer Science, Vietnam." width="100%">
+  <img src="assets/header.svg" alt="Dang Ho Hai. Computer Vision Engineer. Computer Science, Vietnam." width="100%">
 </p>
 
 <h3 align="center">Computer vision · Edge AI</h3>

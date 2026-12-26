@@ -99,13 +99,13 @@ def header():
     name, _ = pixel_word("DANG HO HAI", 56, 104, 12, 0)
     body = name + corners(34, 80, 728, 132, OK)
     body += rect(34, 46, 172, 28, OK, r=4) + text(44, 66, "engineer: CV", 19, "#04130a", weight=700)
-    body += text(56, 264, "Computer Vision · Machine Vision · Edge AI", 25, FG, weight=700)
+    body += text(56, 264, "Computer Vision Engineer", 25, FG, weight=700)
     body += text(56, 301, "Computer Science · Vietnam", 21, DIM)
     body += point_cloud(1010, 170)
     body += (f'<style>@keyframes sweep{{from{{transform:translateX(0)}}to{{transform:translateX(420px)}}}}</style>'
              f'<g class="sweep">{rect(800, 50, 3, 260, CYAN, r=1)}{rect(786, 50, 31, 260, CYAN, r=1, extra="opacity=\".12\"")}</g>')
     body += text(1010, 350, "3D scan → shape defect found", 20, DIM, "middle")
-    card("header", 1280, 392, body, "Dang Ho Hai. Computer Vision, Machine Vision and Edge AI. Computer Science, Vietnam.")
+    card("header", 1280, 392, body, "Dang Ho Hai. Computer Vision Engineer. Computer Science, Vietnam.")
 
 
 def stack():
