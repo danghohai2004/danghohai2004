@@ -75,6 +75,12 @@ def pixel_word(word, x, y, cell, start):
     return "".join(out), (col - 1) * cell
 
 
+def eye(x, y, cx, cy):
+    """Widen the ring and pinch both ends, so it reads as an eye."""
+    u = (x - cx) / 165
+    return cx + 185 * u, cy + (y - cy) * .92 * math.sqrt(max(0, 1 - u * u * .97))
+
+
 def point_cloud(cx, cy):
     """A made-up ring-shaped part seen at an angle, with a dent marked in red."""
     rng, out = random.Random(7), []
@@ -85,9 +91,10 @@ def point_cloud(cx, cy):
             r = 1
         x, y = cx + 165 * r * math.cos(a), cy + 92 * r * math.sin(a) + (rng.uniform(0, 42) if side else 0)
         dent = math.hypot((x - cx - 88) / 34, (y - cy - 22) / 22) < 1
+        x, y = eye(x, y, cx, cy)
         color = NG if dent else (GREY if side else (CYAN if r > .72 else "#5eead4"))
         out.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{2.6 if dent else 1.8}" fill="{color}"/>')
-    out.append(f'<ellipse class="pulse" cx="{cx+88}" cy="{cy+22}" rx="46" ry="32" fill="none" stroke="{NG}" stroke-width="3"/>')
+    out.append(f'<ellipse class="pulse" cx="{eye(cx+88, cy+22, cx, cy)[0]:.1f}" cy="{eye(cx+88, cy+22, cx, cy)[1]:.1f}" rx="46" ry="28" fill="none" stroke="{NG}" stroke-width="3"/>')
     return "".join(out)
 
 
