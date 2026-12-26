@@ -15,7 +15,9 @@ text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',m
 @keyframes px{0%{opacity:.08}5%,97%{opacity:1}100%{opacity:.08}}
 .lamp{animation:lamp 8s infinite}
 @keyframes lamp{0%,24%{opacity:1}30%,94%{opacity:.25}100%{opacity:1}}
-.sweep{animation:sweep 5s ease-in-out infinite alternate}
+.sweep{animation:sweep 5s linear infinite}
+.found{animation:found 5s linear infinite}
+@keyframes found{0%,49%{opacity:0}52%,94%{opacity:1}100%{opacity:0}}
 .pulse{animation:pulse 1.6s ease-in-out infinite}
 @keyframes pulse{50%{opacity:.25}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}.sweep{display:none}}
@@ -94,7 +96,7 @@ def point_cloud(cx, cy):
         x, y = eye(x, y, cx, cy)
         color = NG if dent else (GREY if side else (CYAN if r > .72 else "#5eead4"))
         out.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{2.6 if dent else 1.8}" fill="{color}"/>')
-    out.append(f'<ellipse class="pulse" cx="{eye(cx+88, cy+22, cx, cy)[0]:.1f}" cy="{eye(cx+88, cy+22, cx, cy)[1]:.1f}" rx="46" ry="28" fill="none" stroke="{NG}" stroke-width="3"/>')
+    out.append(f'<ellipse class="found" cx="{eye(cx+88, cy+22, cx, cy)[0]:.1f}" cy="{eye(cx+88, cy+22, cx, cy)[1]:.1f}" rx="46" ry="28" fill="none" stroke="{NG}" stroke-width="3"/>')
     return "".join(out)
 
 
@@ -105,7 +107,7 @@ def header():
     body += text(56, 264, "Computer Vision Engineer", 25, FG, weight=700)
     body += text(56, 301, "Computer Science · Vietnam", 21, DIM)
     body += point_cloud(1010, 170)
-    body += (f'<style>@keyframes sweep{{from{{transform:translateX(0)}}to{{transform:translateX(420px)}}}}</style>'
+    body += (f'<style>@keyframes sweep{{0%{{transform:translateX(0);opacity:1}}80%{{transform:translateX(420px);opacity:1}}88%,100%{{transform:translateX(420px);opacity:0}}}}</style>'
              f'<g class="sweep">{rect(800, 50, 3, 260, CYAN, r=1)}{rect(786, 50, 31, 260, CYAN, r=1, extra="opacity=\".12\"")}</g>')
     body += text(1010, 350, "3D scan → shape defect found", 20, DIM, "middle")
     card("header", 1280, 392, body, "Dang Ho Hai. Computer Vision Engineer. Computer Science, Vietnam.")
