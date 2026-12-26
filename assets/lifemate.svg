@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 630 292" width="630" height="292" role="img" aria-label="LifeMate voice agent. Zalo AI Challenge 2026 · team of 2. Vietnamese voice-to-action agent. Tool calling with a fine-tuned Qwen. QLoRA 4-bit, checked step by step on a dev split."><style>
+text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace}
+.px{animation:px 12s ease-out infinite backwards}
+@keyframes px{0%{opacity:.08}5%,97%{opacity:1}100%{opacity:.08}}
+.lamp{animation:lamp 8s infinite}
+@keyframes lamp{0%,24%{opacity:1}30%,94%{opacity:.25}100%{opacity:1}}
+.sweep{animation:sweep 5s ease-in-out infinite alternate}
+.pulse{animation:pulse 1.6s ease-in-out infinite}
+@keyframes pulse{50%{opacity:.25}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.sweep{display:none}}
+</style><defs><pattern id="g" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#132038"/></pattern></defs><rect x="1" y="1" width="628" height="290" rx="18" fill="#0b1220" stroke="#22324d" /><rect x="1" y="1" width="628" height="290" rx="18" fill="url(#g)" stroke="none" /><text x="32" y="50" font-size="28" fill="#e6edf3" text-anchor="start" font-weight="700">LifeMate voice agent</text><text x="32" y="80" font-size="17" fill="#ffb020" text-anchor="start" font-weight="400">Zalo AI Challenge 2026 · team of 2</text><text x="32" y="118" font-size="19" fill="#93a4bf" text-anchor="start" font-weight="400">Vietnamese voice-to-action agent.</text><text x="32" y="146" font-size="19" fill="#93a4bf" text-anchor="start" font-weight="400">Tool calling with a fine-tuned Qwen.</text><path d="M32 194V176H50 M580 176H598V194 M598 246V264H580 M50 264H32V246" fill="none" stroke="#ffb020" stroke-width="4"/><text x="315.0" y="222" font-size="36" fill="#ffb020" text-anchor="middle" font-weight="700">QLoRA 4-bit</text><text x="315.0" y="250" font-size="17" fill="#93a4bf" text-anchor="middle" font-weight="400">checked step by step on a dev split</text></svg>
