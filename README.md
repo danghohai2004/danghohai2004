@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/h-projects.svg" alt="Projects" width="100%">
+  <img src="assets/h-projects.svg" alt="PROJECTS" width="100%">
 </p>
 
 <p align="center">
@@ -17,7 +17,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/h-stack.svg" alt="Tech Stack" width="100%">
+  <img src="assets/h-stack.svg" alt="TECH STACK" width="100%">
 </p>
 
 <p align="center">
@@ -25,7 +25,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/h-contact.svg" alt="Contact" width="100%">
+  <img src="assets/h-contact.svg" alt="CONTACT" width="100%">
 </p>
 
 <p align="center">
