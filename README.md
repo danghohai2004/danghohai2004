@@ -13,11 +13,11 @@
 
 <p align="center">
   <a href="https://github.com/danghohai2004/facevec-attend"><img src="assets/facevec.svg" alt="Face Attendance. Personal. InsightFace embeddings in Qdrant, FastAPI over WebSocket, anti-spoofing. ~20 ms, per face embedding on CPU (buffalo_sc)." width="49%"></a>
-  <a href="https://github.com/danghohai2004/ParkingSpot-ML"><img src="assets/parking.svg" alt="Parking Spot Occupancy. Personal. Finds spots with OpenCV connected components, classifies them with an SVM. empty / taken, rechecks only the spots that changed." width="49%"></a>
+  <a href="https://github.com/danghohai2004/ParkingSpot-ML"><img src="assets/parking.svg" alt="Parking Spot Occupancy. Personal. Finds spots with OpenCV connected components, classifies them with an SVM. Empty / taken, rechecks only the spots that changed." width="49%"></a>
 </p>
 
 <p align="center">
-  <img src="assets/h-stack.svg" alt="Tech stack" width="100%">
+  <img src="assets/h-stack.svg" alt="Tech Stack" width="100%">
 </p>
 
 <p align="center">
@@ -31,10 +31,6 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/danghohai2004"><img src="assets/linkedin.svg" alt="LinkedIn" width="23%"></a>
   <a href="mailto:dhhaics2004@gmail.com"><img src="assets/email.svg" alt="Email" width="23%"></a>
-</p>
-
-<p align="center">
-  <img src="assets/footer.svg" alt="Open to work, open to relocation." width="100%">
 </p>
 
 <!-- cards are drawn by build.py -->
