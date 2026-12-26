@@ -2,7 +2,9 @@
   <img src="assets/header.svg" alt="Dang Ho Hai. Computer Vision Engineer. Computer Science, Vietnam." width="100%">
 </p>
 
-<h3 align="center">Computer vision · Edge AI</h3>
+<p align="center">
+  <img src="assets/h-projects.svg" alt="Projects" width="100%">
+</p>
 
 <p align="center">
   <img src="assets/visionqc.svg" alt="VisionQC 3D. Personal · private repo. 3D-scan defect inspector in C++: ICP alignment, small U-Net on colour. 101/104 · 86/87, defects not passed as OK (MVTec 3D-AD)." width="49%">
@@ -15,7 +17,15 @@
 </p>
 
 <p align="center">
+  <img src="assets/h-stack.svg" alt="Tech stack" width="100%">
+</p>
+
+<p align="center">
   <img src="assets/stack.svg" alt="Tools: C++, Python, OpenCV, Open3D, YOLO, InsightFace, PyTorch, ONNX, TensorRT, FastAPI, Qdrant, PostgreSQL, Docker, CMake, Linux" width="100%">
+</p>
+
+<p align="center">
+  <img src="assets/h-contact.svg" alt="Contact" width="100%">
 </p>
 
 <p align="center">

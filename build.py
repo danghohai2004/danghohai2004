@@ -139,6 +139,20 @@ def button(name, label, color):
     card(name, 300, 80, body, label)
 
 
+def divider(name, label, color):
+    """A section title between blocks; transparent, so it sits on a light or dark page."""
+    half = len(label) * 9 + 46
+    left, right = 640 - half, 640 + half
+    svg = (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 96" width="1280" height="96" '
+           f'role="img" aria-label="{label}"><style>{STYLE}</style>'
+           f'{rect(20, 47, left - 40, 2, GREY, r=1)}{rect(right + 20, 47, 1240 - right, 2, GREY, r=1)}'
+           f'{rect(left, 22, half * 2, 52, BG, color, 26)}'
+           f'<circle class="pulse" cx="{left + 28}" cy="48" r="7" fill="{color}"/>'
+           f'{text(652, 57, label, 26, FG, "middle", 700)}</svg>')
+    xml.dom.minidom.parseString(svg)
+    (OUT / f"{name}.svg").write_text(svg)
+
+
 def footer():
     cells = "".join(rect(40 + i * 30, 30, 26, 26, OK, r=4, extra=f'class="px" style="animation-delay:{i*.12:.2f}s"')
                     for i in range(24))
@@ -162,6 +176,9 @@ if __name__ == "__main__":
             ["Finds spots with OpenCV connected", "components, classifies them with an SVM."],
             "empty / taken", "rechecks only the spots that changed", NG)
     stack()
+    divider("h-projects", "PROJECTS", OK)
+    divider("h-stack", "TECH STACK", CYAN)
+    divider("h-contact", "CONTACT", WARN)
     button("linkedin", "LinkedIn", CYAN)
     button("email", "Email", NG)
     footer()
