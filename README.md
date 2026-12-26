@@ -37,3 +37,5 @@
 <p align="center">
   <img src="assets/footer.svg" alt="Open to work, open to relocation." width="100%">
 </p>
+
+<!-- cards are drawn by build.py -->
