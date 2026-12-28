@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/visionqc.svg" alt="VisionQC 3D. Personal · private repo. 3D-scan defect inspector in C++: ICP alignment, small U-Net on colour. 101/104 · 86/87, defects not passed as OK (MVTec 3D-AD)." width="49%">
+  <a href="https://github.com/danghohai2004/visionqc-3d"><img src="assets/visionqc.svg" alt="VisionQC 3D. Personal. 3D-scan defect inspector in C++: ICP alignment, small U-Net on colour. 101/104 · 86/87, defects not passed as OK (MVTec 3D-AD)." width="49%"></a>
   <a href="https://github.com/danghohai2004/facemask-detector"><img src="assets/facemask.svg" alt="Face Mask Detection. Personal. YOLOv8m, 3 classes, exported to TensorRT FP16 on an RTX 3050 laptop. 20 → 30 FPS, mAP@0.5 0.95 on validation." width="49%"></a>
 </p>
 

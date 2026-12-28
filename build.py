@@ -85,7 +85,7 @@ def divider(name, label, color):
 if __name__ == "__main__":
     OUT.mkdir(exist_ok=True)
     header()
-    project("visionqc", "VisionQC 3D", "Personal · private repo",
+    project("visionqc", "VisionQC 3D", "Personal",
             ["3D-scan defect inspector in C++:", "ICP alignment, small U-Net on colour."],
             "101/104 · 86/87", "defects not passed as OK (MVTec 3D-AD)", OK)
     project("facemask", "Face Mask Detection", "Personal",
